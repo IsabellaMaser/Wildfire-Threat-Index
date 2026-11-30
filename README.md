@@ -34,6 +34,73 @@ This index carries several limitations and uncertainties that can lead to false 
 ---
 
 
+# Southern California Wildfire Threat Index — Meteo 473
+
+
+## Team
+
+| Group member | Role and specific contributions |
+|---|---|
+| Isabella Maser | [Data processing, validation, plotting...] |
+| Eli Posa | [Index methodology, JS interaction...] |
+| Claire Ross | [Index methodology, JS interaction...] |
+
+## Purpose and audience
+
+[Who should use this index? Which weather-related question does it answer?]
+
+## Method
+
+- **Model / dataset:** [Name, initialization time and archived event.]
+- **Variables and units:** 	Air Quality	(ppm), Surface Wind Speed	(mph), Surface Wind Direction	(degrees), Precipitation (inches), Vertical Velocity (mph), Smoke (µg/m³)
+- **Index function:** [`path/to/index_function.py` + formula explanation]
+- **Scale interpretation:**
+  
+| Score Range | Air Quality Status | Public Health Impact |
+| :--- | :--- | :--- |
+| **Low (Near 0)** | Good / Unimpacted | Safe conditions for everyone, including sensitive groups. |
+| **High (Near 100)** | Dangerous | Unsafe air quality conditions due to heavy wildfire smoke. |
+- **Limitations:** Because the model relies on meteorological conditions, days with low precipitation, high vertical velocity, and strong winds blowing toward populated areas can trigger a high-risk alert even when minimal smoke is actually present. Additionally, the index assumes that higher wind speeds in specific directions will transport smoke into populated regions, which can create false alarms when strong winds instead disperse and clear smoke out of an area more quickly. Finally, missing meteorological or air quality observations on certain days must be filtered out before the index can be calculated and displayed, introducing potential gaps and uncertainty into the model's output.
+
+---
+
+## Results
+
+[Describe one high-end and one low-end result with specific evidence. State whether images are historical or live.]
+
+## How to reproduce
+
+1. Set up [Python version and necessary environment, e.g. conda environment details].
+2. Obtain [model, source, initialization, variables, access instructions] and save to `data/` locally. **Do not upload large GRIB/NetCDF data.**
+3. Run [`python path/to/your_processing_script.py`] to create local data outputs.
+4. Run [`python path/to/your_plot_script.py`] to create images for all forecast lead times.
+5. Place images at `website/images/` (or [your chosen relative path]) and open `website/index.html` in a browser.
+
+## Repository organization
+
+| Path | Purpose |
+|---|---|
+| `website/` | HTML / CSS / JavaScript and final displayed PNGs |
+| `scripts/` | Code for calculating the index and exporting plots |
+| `notebooks/` | Explanatory and evaluation notebooks |
+| `docs/` | Methods, evaluation, accessibility and disclosures |
+| `data/` | Local model files only; ignored by GitHub |
+
+## Collaboration and AI use
+
+- See `AI_DISCLOSURE_AND_CONTRIBUTIONS.md` for individual responsibilities, examples of tests performed, and use of AI tools.
+- Each member contributed through their own GitHub account using the repository web interface. [Link to visible contributions or commit history.]
+
+## Site / code links
+
+- Website: [actual public URL]
+- GitHub repository: [actual URL]
+
+## License
+
+[Choose an appropriate LICENSE and attribute any third-party code/images/data.]
+
+
 
 
 
