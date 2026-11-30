@@ -1,1 +1,8 @@
-# WildfireThreatIndex
+# Wildfire Threat Index
+Purpose/audience, model/input variables, formula, execution instructions, limitations, team****
+
+Our index looks at the air quality across Southern California. We are looking specifically at the Palisades Fires that started January 8th 2025 at 00z and burned until January 31st 2025 at 00z. We are focused specifiaclly on the impact that these fires had on air quality in Southern California because it has the largest population and thus the most people who were impacted. Poor air quality affects everybody, especially those who are more sensitive such as young children, the elderly, and people with preexisting medical conditions. 
+
+A high score would mean that the air quality is very bad, indicating unsafe conditions for the public. A low score would mean that the air quality is good, indicating safe conditions for everyone, including those who are more sensitive. Wild fires and smoke have harmful effects on health due to the fine particulate matter, hazardous gases, and chemicals found within smoke. This can cause respiratory issues, cardiovascular stress, and fatigue, along with long term effects such as lung disease or cancer. Wind speed, direction and precipitation impact the effect of wildfires and smoke on air quality. Depending on the direction and speed of the wind blowing the smoke, some areas may have a better air quality than others. Precipitation also impacts air quality as dryer air tends to lead to worse air quality as it takes longer for the hazardous particles to reach the ground. This results in areas experiencing poor air qualities for longer amounts of time. 
+
+There could be model uncertainties/limitations due to missing data on certain days. This would mean we would have to remove that missing data in order for our index to be displayed on a website.
