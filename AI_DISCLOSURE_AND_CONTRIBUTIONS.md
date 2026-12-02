@@ -4,7 +4,7 @@
 
 **Member 1: Isabella Maser**
 
-- Files, sections and tasks I directly contributed: Milestone 1 step 1, step 3, step 6, step 8 derived field and colormap, and completed step 8 Observations. Milestone 2 step 1, step 3, and step 5. Wrote README.md
+- Files, sections and tasks I directly contributed: Milestone 1 step 1, step 3, step 6, step 8 derived field and colormap, and completed step 8 Observations. Milestone 2 step 1, step 3, and step 5. Wrote README.md, Wrote Methods and Interpritation.
 - How I tested the parts I worked on: [...]
 - One specific choice I made and why: [...]
 - AI tools used (or "none"): [...]
