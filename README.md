@@ -56,7 +56,7 @@ Both cases represent historical HRRR model forecasts from January 2025.
 
 ## Collaboration and AI use
 
-- See `AI_DISCLOSURE_AND_CONTRIBUTIONS.md` for individual responsibilities, examples of tests performed, and use of AI tools.
+- See [`AI_DISCLOSURE_AND_CONTRIBUTIONS.md`](https://github.com/IsabellaMaser/Wildfire-Threat-Index/blob/main/AI_DISCLOSURE_AND_CONTRIBUTIONS.md) for individual responsibilities, examples of tests performed, and use of AI tools.
 - Each member contributed through their own GitHub account using the repository web interface. (https://github.com/IsabellaMaser/Wildfire-Threat-Index/commits)
 
 ## Site / code links
