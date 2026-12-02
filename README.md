@@ -53,7 +53,7 @@ The inputs weighted the most is smoke mass density, as these observations have t
 ## Collaboration and AI use
 
 - See `AI_DISCLOSURE_AND_CONTRIBUTIONS.md` for individual responsibilities, examples of tests performed, and use of AI tools.
-- Each member contributed through their own GitHub account using the repository web interface. [Link to visible contributions or commit history.]
+- Each member contributed through their own GitHub account using the repository web interface. (https://github.com/IsabellaMaser/Wildfire-Threat-Index/commits)
 
 ## Site / code links
 
