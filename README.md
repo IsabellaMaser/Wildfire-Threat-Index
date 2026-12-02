@@ -51,7 +51,7 @@ This index carries several limitations and uncertainties that can lead to false 
 
 ## Method
 
-- **Model / dataset:** [Name, initialization time and archived event.]
+- **Model / dataset:** HRRR, 2025-01-09 18:00, Palisades Fires
 - **Variables and units:** 	Air Quality	(ppm), Surface Wind Speed	(mph), Surface Wind Direction	(degrees), Precipitation (inches), Vertical Velocity (mph), Smoke (µg/m³)
 - **Index function:** [`path/to/index_function.py` + formula explanation]
 - **Scale interpretation:**
@@ -93,7 +93,7 @@ This index carries several limitations and uncertainties that can lead to false 
 
 ## Site / code links
 
-- Website: [actual public URL]
+- Website: https://www.meteo.psu.edu/meteo473/fa26/group3/#about 
 - GitHub repository: [actual URL]
 
 ## License
