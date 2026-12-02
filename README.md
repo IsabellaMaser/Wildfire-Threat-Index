@@ -53,7 +53,8 @@ This index carries several limitations and uncertainties that can lead to false 
 
 - **Model / dataset:** HRRR, 2025-01-09 18:00, Palisades Fires
 - **Variables and units:** 	Air Quality	(ppm), Surface Wind Speed	(mph), Surface Wind Direction	(degrees), Precipitation (inches), Vertical Velocity (mph), Smoke (µg/m³)
-- **Index function:** [`path/to/index_function.py` + formula explanation]
+- **Index function:** $$Severity = 0.5(Smoke) + 0.15(Wind) + 0.15(Wind Direction) + 0.1(Vertical Velocity) + 0.1(-Precipitation)$$
+The inputs weighted the most is smoke mass density, as these observations have the most significant impact on human health. Next, wind would be weighted the most to show where smoke will the transported to predict where air quality will worsen over the time period. Wind is separated into two components, speed and direction. Higher wind speeds in a given direction will bring smoke more quickly into certain areas. Wind directions from certain areas will not impact the greater Los Angeles region. Vertical velocity and precipitation still contribute, but their impacts are smaller compared to AQI and wind, as they have low values for a majority of the region. All variables will be normalized on a 0-100 scale before being used in the severity calculation. This weighting is done by maintaining the fraction of the data on a min-max spread. This fraction is transformed to be out of 100, allowing for weighting to occur properly.
 - **Scale interpretation:**
   
 | Score Range | Air Quality Status | Public Health Impact |
@@ -94,7 +95,7 @@ This index carries several limitations and uncertainties that can lead to false 
 ## Site / code links
 
 - Website: https://www.meteo.psu.edu/meteo473/fa26/group3/#about 
-- GitHub repository: [actual URL]
+- GitHub repository: https://github.com/IsabellaMaser/Wildfire-Threat-Index
 
 ## License
 
