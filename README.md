@@ -5,7 +5,7 @@
 
 | Group member | Role and specific contributions |
 |---|---|
-| Isabella Maser | [Data processing, validation, plotting...] |
+| Isabella Maser | ReadMe[Data processing, validation, plotting...] |
 | Eli Posa | [Index methodology, JS interaction...] |
 | Claire Ross | [Index methodology, JS interaction...] |
 
@@ -29,9 +29,13 @@ The inputs weighted the most is smoke mass density, as these observations have t
 ---
 
 ## Results
+**High-End Case:** The January 9, 2025 HRRR forecast, initialized at 02 UTC and valid at 22 UTC (+20 hours), produced an MS2 threat index ranging from 12.33 to 83.58.
 
-[Describe one high-end and one low-end result with specific evidence. State whether images are historical or live.]
+**Low-End Case:** The January 7, 2025 HRRR forecast, initialized at 00 UTC and valid at 06 UTC (+6 hours), produced an MS2 threat index ranging from 8.70 to 84.47.
 
+Both cases represent historical HRRR model forecasts from January 2025. 
+
+---
 ## How to reproduce
 
 1. Set up [Python version and necessary environment, e.g. conda environment details].
