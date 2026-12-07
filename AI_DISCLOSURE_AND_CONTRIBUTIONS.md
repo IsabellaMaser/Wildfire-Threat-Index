@@ -11,9 +11,9 @@
 - Example prompts, generated output and where incorporated: [...]
 - Corrections / tests of AI output and what I learned: [...]
 
-**Member 2: [name]**
+**Member 2: Eli Posa**
 
-- Files, sections and tasks I directly contributed: [...]
+- Files, sections and tasks I directly contributed: LICENSE.md, About 
 - How I tested the parts I worked on: [...]
 - One specific choice I made and why: [...]
 - AI tools used (or "none"): [...]
