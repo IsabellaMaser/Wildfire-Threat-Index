@@ -5,7 +5,7 @@
 
 | Group member | Role and specific contributions |
 |---|---|
-| Isabella Maser | ReadMe[Data processing, validation, plotting...] |
+| Isabella Maser | Wrote ReadMe, Uploaded files to Github|
 | Eli Posa | [Index methodology, JS interaction...] |
 | Claire Ross | [Index methodology, JS interaction...] |
 
