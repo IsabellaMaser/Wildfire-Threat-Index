@@ -1,6 +1,6 @@
 # MS3: individual contributions and AI-use disclosure
 
-**Group / index:** [name]
+**Group / index:** Group 3/Wildfire Threat Risk Index
 
 **Member 1: Isabella Maser**
 
@@ -13,10 +13,10 @@
 
 **Member 2: Eli Posa**
 
-- Files, sections and tasks I directly contributed: LICENSE.md, About 
+- Files, sections and tasks I directly contributed: LICENSE.md, the About section on the website 
 - How I tested the parts I worked on: [...]
-- One specific choice I made and why: [...]
-- AI tools used (or "none"): [...]
+- One specific choice I made and why: I made the choice to include each member's contributions throughout the project in the About section on the website, ensuring everyone received credit for their work.
+- AI tools used (or "none"): I used ChatGPT to help me determine what license would best fit our project. I ended up choosing the MIT License because it allows users to use the software and files free of restriction.
 - Example prompts, generated output and where incorporated: [...]
 - Corrections / tests of AI output and what I learned: [...]
 
