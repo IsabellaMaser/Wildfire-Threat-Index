@@ -39,10 +39,9 @@ Both cases represent historical HRRR model forecasts from January 2025.
 ## How to reproduce
 
 1. Set up JupyterLab.
-2. Obtain [model, source, initialization, variables, access instructions] and save to `data/` locally. **Do not upload large GRIB/NetCDF data.**
-3. Run [`python path/to/your_processing_script.py`] to create local data outputs.
-4. Run [`python path/to/your_plot_script.py`] to create images for all forecast lead times.
-5. Place images at `website/images/` (or [your chosen relative path]) and open `website/index.html` in a browser.
+2. Obtain the HRRR sfc product via AWS initialized 2025-01-09 18:00. Include variables surface wind speed, surface wind direction, precipitation, and vertical velocity and save to `data/` locally. See 'MS1.ipynb" cell 16. 
+3. Run `threat_index.py` to create images for all forecast lead times. See MS2.ipynb
+4. Place images at `website/images/`
 
 ## Repository organization
 
