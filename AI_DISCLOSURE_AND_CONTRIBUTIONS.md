@@ -15,14 +15,12 @@
 - One specific choice I made and why: I made the choice to include each member's contributions throughout the project in the About section on the website, ensuring everyone received credit for their work.
 - AI tools used (or "none"): I used ChatGPT to help me determine what license would best fit our project. I ended up choosing the MIT License because it allows users to use the software and files free of restriction.
 
-**Member 3: [name]**
+**Member 3: Claire Ross**
 
-- Files, sections and tasks I directly contributed: [...]
-- How I tested the parts I worked on: [...]
-- One specific choice I made and why: [...]
-- AI tools used (or "none"): [...]
-- Example prompts, generated output and where incorporated: [...]
-- Corrections / tests of AI output and what I learned: [...]
+- Files, sections and tasks I directly contributed: Edited website layout, theme, first body text and main titles. 
+- How I tested the parts I worked on: I experimented with the colors
+- One specific choice I made and why: IDK ill change this later
+- AI tools used (or "none"): ChatGPT to help identify which hex colors were which in the styles.css folder.
 
 **Group statement:** [Describe how work was coordinated, reviewed, and integrated. Include all members.]
 
