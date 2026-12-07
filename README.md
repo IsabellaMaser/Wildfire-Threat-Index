@@ -6,7 +6,7 @@
 | Group member | Role and specific contributions |
 |---|---|
 | Isabella Maser | Wrote ReadMe, Uploaded files to Github|
-| Eli Posa | [Index methodology, JS interaction...] |
+| Eli Posa | Figured out which license to use for the project & created the LICENSE.md file, wrote the About section on the website |
 | Claire Ross | [Index methodology, JS interaction...] |
 
 ## Purpose and audience
