@@ -38,7 +38,7 @@ Both cases represent historical HRRR model forecasts from January 2025.
 ---
 ## How to reproduce
 
-1. Set up [Python version and necessary environment, e.g. conda environment details].
+1. Set up JupyterLab.
 2. Obtain [model, source, initialization, variables, access instructions] and save to `data/` locally. **Do not upload large GRIB/NetCDF data.**
 3. Run [`python path/to/your_processing_script.py`] to create local data outputs.
 4. Run [`python path/to/your_plot_script.py`] to create images for all forecast lead times.
@@ -48,11 +48,11 @@ Both cases represent historical HRRR model forecasts from January 2025.
 
 | Path | Purpose |
 |---|---|
-| `website/` | HTML / CSS / JavaScript and final displayed PNGs |
-| `scripts/` | Code for calculating the index and exporting plots |
-| `notebooks/` | Explanatory and evaluation notebooks |
-| `docs/` | Methods, evaluation, accessibility and disclosures |
-| `data/` | Local model files only; ignored by GitHub |
+| `README.md` | Purpose/audience, model/input variables, formula, execution instructions, limitations, team |
+| `LICENSE` | Explains permitted reuse of original code |
+| `AI_DISCLOSURE_AND_CONTRIBUTIONS` | Each individuals contributions to the project and how AI was used |
+| `MS1.ipynb` | Project notebook for milestone one |
+| `MS2.ipynb` | Project notebook for milestone two|
 
 ## Collaboration and AI use
 
