@@ -64,8 +64,7 @@ Both cases represent historical HRRR model forecasts from January 2025.
 - GitHub repository: https://github.com/IsabellaMaser/Wildfire-Threat-Index
 
 ## License
-
-[Choose an appropriate LICENSE and attribute any third-party code/images/data.]
+LICENSE.md 
 
 
 
