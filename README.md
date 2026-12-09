@@ -5,7 +5,7 @@
 
 | Group member | Role and specific contributions |
 |---|---|
-| Isabella Maser | Created Github repository, Wrote ReadMe, Uploaded files to Github, Wrote Methods and Interpritation|
+| Isabella Maser | Created Github repository, Wrote ReadMe, Uploaded files to Github, Wrote Methods and Interpritation, created 'Variable Explorer' page|
 | Eli Posa | Figured out which license to use for the project & created the LICENSE.md file, wrote the About section on the website |
 | Claire Ross | [Index methodology, JS interaction...] |
 
