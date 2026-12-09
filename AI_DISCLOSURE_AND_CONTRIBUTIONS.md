@@ -4,10 +4,15 @@
 
 **Member 1: Isabella Maser**
 
-- Files, sections and tasks I directly contributed: Created github repository, wrote README.md, and wrote Methods and Interpretation.
+- Files, sections and tasks I directly contributed: Created github repository, wrote README.md, and wrote Methods and Interpretation, created 'Variable Explorer' page
 - How I tested the parts I worked on: After completing any changes, I double checked our website to make sure those changes were successfully committed. 
-- One specific choice I made and why: I chose to write our Methods and Interpretation section on our website using previous statements we made on MS1 and MS2. I did this because we collaborated on the previous milestones to come up with our methods and how our data would be interpreted. By combining them, it makes sure that all of us had a say in our final product. 
-- AI tools used (or "none"): none
+- One specific choice I made and why: I chose to use a slider on our 'Variable Explorer' page because it makes it easier to see the progression of the variables across a time period.
+- AI tools used (or "none"): ChatGPT
+- Example prompts, generated output and where incorporated:
+  - Prompt: "This is our current website code. How can we create a separate page with an interface that lets you click each variable of the wildfire and shows a graph of that variable?"
+  - Generated Output: basic code structure of a variable.html file along with a css and js file.
+  - Incorporated: In our 'Variable Explorer' page
+- Corrections / tests of AI output and what I learned: I had to correct a lot of the formatting to make the 'Variable Explorer' page match our home page. This taught me about the how the different files connect to one another and how to make changes in one file to change another. 
 
 **Member 2: Eli Posa**
 
@@ -21,7 +26,7 @@
 - How I tested the parts I worked on: I experimented with the colors
 - One specific choice I made and why: IDK ill change this later
 - AI tools used (or "none"): ChatGPT to help identify which hex colors were which in the styles.css folder.
+- Example prompts, generated output and where incorporated: [...]
+- Corrections / tests of AI output and what I learned: [...]
 
 **Group statement:** [Describe how work was coordinated, reviewed, and integrated. Include all members.]
-
-> MS3 allows extensive generative-AI code help, but it must be disclosed. Every member should be able to explain and demonstrate the code they submit. Do not share secrets or private information with public AI tools.
