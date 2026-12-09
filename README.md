@@ -52,7 +52,7 @@ Both cases represent historical HRRR model forecasts from January 2025.
 | `AI_DISCLOSURE_AND_CONTRIBUTIONS` | Each individuals contributions to the project and how AI was used |
 | `MS1.ipynb` | Project notebook for milestone one |
 | `MS2.ipynb` | Project notebook for milestone two|
-| `threat_index.py` | code for our threat index|
+| `threat_index.py` | Code for our threat index|
 
 ## Collaboration and AI use
 
