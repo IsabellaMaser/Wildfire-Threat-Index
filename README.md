@@ -7,7 +7,7 @@
 |---|---|
 | Isabella Maser | Created Github repository, Wrote ReadMe, Uploaded files to Github, Wrote Methods and Interpritation, created 'Variable Explorer' page|
 | Eli Posa | Figured out which license to use for the project & created the LICENSE.md file, wrote the About section on the website |
-| Claire Ross | [Index methodology, JS interaction...] |
+| Claire Ross | Created Methods and About Us pages and modified website theme. Linked pages across all html files within the website. |
 
 ## Purpose and audience
 The target users for our threat index are citizens in Southern California. Our model aims to predict severe air quality events from wildfire smoke in metropolitan areas of Southern California, allowing citizens to understand health risks even if they are not directly impacted by fires themselves.
